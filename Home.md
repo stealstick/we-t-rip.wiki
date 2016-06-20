@@ -1,7 +1,11 @@
 # 기획
 ##디자인
 머터리얼 디자인 중심
-
+http://materializecss.com/color.html
+https://material.google.com/#introduction-goals
+http://www.materialpalette.com/light-blue/cyan
+https://dribbble.com/
+https://www.behance.net/
 ## 우선 순위
 메인 화면
 
